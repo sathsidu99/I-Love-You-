@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Imalka 💕</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="song/background.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Step 1: Love Letter Envelope -->
+        <div class="step active" id="step1">
+            <div class="envelope-container">
+                <div class="floating-hearts">
+                    <div class="f-heart">💖</div>
+                    <div class="f-heart">💕</div>
+                    <div class="f-heart">💗</div>
+                </div>
+                
+                <div class="envelope" id="loveEnvelope">
+                    <div class="envelope-front">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <div class="seal">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="to-label">
+                                <p>To: My Beautiful Imalka</p>
+                                <p class="from-label">From: Your Love</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="instruction">
+                    <p>Click the three hearts to open</p>
+                    <div class="hearts-to-unlock">
+                        <div class="unlock-heart" data-number="1">
+                            <div class="heart-icon">💖</div>
+                            <span class="heart-num">1</span>
+                        </div>
+                        <div class="unlock-heart" data-number="2">
+                            <div class="heart-icon">💖</div>
+                            <span class="heart-num">2</span>
+                        </div>
+                        <div class="unlock-heart" data-number="3">
+                            <div class="heart-icon">💖</div>
+                            <span class="heart-num">3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2: I Love You Message in 10 Languages -->
+        <div class="step" id="step2">
+            <div class="love-message-container">
+                <div class="message-header">
+                    <div class="heart-beat">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h2>I Love You Imalka</h2>
+                </div>
+                
+                <div class="typing-area">
+                    <div class="typewriter-text" id="mainMessage"></div>
+                    <div class="cursor"></div>
+                </div>
+                
+                <div class="languages-box">
+                    <h3>In 10 Different Languages:</h3>
+                    <div class="languages-list">
+                        <div class="lang-item"><span class="flag">🇬🇧</span> English: I Love You</div>
+                        <div class="lang-item"><span class="flag">🇱🇰</span> Sinhala: මම ඔයාට ආදරෙයි</div>
+                        <div class="lang-item"><span class="flag">🇫🇷</span> French: Je t'aime</div>
+                        <div class="lang-item"><span class="flag">🇪🇸</span> Spanish: Te amo</div>
+                        <div class="lang-item"><span class="flag">🇮🇹</span> Italian: Ti amo</div>
+                        <div class="lang-item"><span class="flag">🇩🇪</span> German: Ich liebe dich</div>
+                        <div class="lang-item"><span class="flag">🇯🇵</span> Japanese: 愛してる</div>
+                        <div class="lang-item"><span class="flag">🇰🇷</span> Korean: 사랑해</div>
+                        <div class="lang-item"><span class="flag">🇨🇳</span> Chinese: 我爱你</div>
+                        <div class="lang-item"><span class="flag">🇮🇳</span> Hindi: मैं तुमसे प्यार करता हूँ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3: Panda with Gift -->
+        <div class="step" id="step3">
+            <div class="panda-scene">
+                <div class="scene-title">
+                    <h2><i class="fas fa-gift"></i> A Special Gift For You</h2>
+                </div>
+                
+                <div class="panda-container">
+                    <div class="panda">
+                        <div class="panda-face">
+                            <div class="ear left"></div>
+                            <div class="ear right"></div>
+                            <div class="eye left"></div>
+                            <div class="eye right"></div>
+                            <div class="nose"></div>
+                            <div class="mouth"></div>
+                        </div>
+                        <div class="panda-body">
+                            <div class="arm left"></div>
+                            <div class="arm right"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="gift" id="pandaGift">
+                        <div class="gift-box">
+                            <div class="gift-lid"></div>
+                            <div class="gift-body">
+                                <div class="ribbon"></div>
+                            </div>
+                        </div>
+                        <div class="sparkles">
+                            <div class="sparkle"></div>
+                            <div class="sparkle"></div>
+                            <div class="sparkle"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="instruction">
+                    <p>Click the gift box to continue</p>
+                    <div class="arrow-down">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 4: Couple Making Heart -->
+        <div class="step" id="step4">
+            <div class="couple-scene">
+                <div class="scene-title">
+                    <h2><i class="fas fa-heart"></i> Two Hearts Becoming One</h2>
+                </div>
+                
+                <div class="couple-animation">
+                    <div class="person male">
+                        <div class="person-head"></div>
+                        <div class="person-body"></div>
+                        <div class="person-arm left"></div>
+                        <div class="person-arm right"></div>
+                    </div>
+                    
+                    <div class="heart-creation">
+                        <div class="forming-heart"></div>
+                        <div class="heart-glow"></div>
+                    </div>
+                    
+                    <div class="person female">
+                        <div class="person-head"></div>
+                        <div class="person-body"></div>
+                        <div class="person-arm left"></div>
+                        <div class="person-arm right"></div>
+                    </div>
+                </div>
+                
+                <div class="love-quote">
+                    <p>"Together we create something beautiful"</p>
+                </div>
+                
+                <button class="next-step-btn" id="goToPassword">
+                    Continue to Our Secret <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Step 5: Password Page -->
+        <div class="step" id="step5">
+            <div class="password-container">
+                <div class="password-header">
+                    <i class="fas fa-lock"></i>
+                    <h2>Unlock My Heart</h2>
+                </div>
+                
+                <div class="password-content">
+                    <div class="password-hint">
+                        <p>Hint: The password is our special emoji combination</p>
+                        <div class="emoji-combination">
+                            <span>🥺</span>
+                            <span class="plus">+</span>
+                            <span>💗</span>
+                            <span class="equals">=</span>
+                            <span class="question">?</span>
+                        </div>
+                    </div>
+                    
+                    <div class="password-input-area">
+                        <div class="input-wrapper">
+                            <input type="text" 
+                                   id="passwordField" 
+                                   placeholder="Enter password (emoji)" 
+                                   maxlength="2"
+                                   readonly>
+                            <div class="input-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="emoji-selector">
+                            <button class="emoji-option" data-emoji="🥺">🥺</button>
+                            <button class="emoji-option" data-emoji="💗">💗</button>
+                            <button class="emoji-option" data-emoji="💕">💕</button>
+                            <button class="emoji-option" data-emoji="❤️">❤️</button>
+                            <button class="emoji-option" data-emoji="😍">😍</button>
+                        </div>
+                        
+                        <button class="hint-btn" id="getHint">
+                            <i class="fas fa-lightbulb"></i> Need a hint?
+                        </button>
+                        
+                        <div class="hint-message" id="hintMessage">
+                            <p>The password shows my feelings for you when we're apart</p>
+                            <div class="reveal-password">
+                                <span>🥺</span>
+                                <span>💗</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="password-result" id="passwordResult"></div>
+                    
+                    <div class="whatsapp-link">
+                        <button class="whatsapp-btn" id="getPasswordLink">
+                            <i class="fab fa-whatsapp"></i> Get Password
+                        </button>
+                        <p class="small-note">(Password = 🥺💗)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 6: WhatsApp Message -->
+        <div class="step" id="step6">
+            <div class="whatsapp-container">
+                <div class="whatsapp-ui">
+                    <div class="whatsapp-header">
+                        <div class="contact">
+                            <div class="contact-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="contact-info">
+                                <h3>Imalka 💖</h3>
+                                <p>online</p>
+                            </div>
+                        </div>
+                        <div class="whatsapp-logo">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-area">
+                        <div class="message received">
+                            <div class="msg-content">
+                                <p>Hey love! 💕</p>
+                                <span class="msg-time">10:30 AM</span>
+                            </div>
+                        </div>
+                        
+                        <div class="message sent">
+                            <div class="msg-content">
+                                <p>I Love You Imalka! 💗</p>
+                                <span class="msg-time">10:31 AM</span>
+                                <div class="msg-status">
+                                    <i class="fas fa-check-double"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="typing-indicator">
+                            <div class="typing-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <p>Imalka is typing...</p>
+                        </div>
+                        
+                        <div class="message received">
+                            <div class="msg-content">
+                                <p>I love you too baby! 🥺💗</p>
+                                <span class="msg-time">10:32 AM</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="message-details">
+                        <p><i class="fas fa-paper-plane"></i> Sent to: +94 74 153 8385</p>
+                        <div class="delivery-status">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Message sent successfully!</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="next-step-btn" id="nextToDate">
+                    Continue to Our Special Day <i class="fas fa-calendar-heart"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Step 7: Our Date Display -->
+        <div class="step" id="step7">
+            <div class="date-container">
+                <div class="date-header">
+                    <h2><i class="fas fa-heart-circle-bolt"></i> Our Beautiful Beginning</h2>
+                </div>
+                
+                <div class="date-display">
+                    <div class="special-date">
+                        <div class="date-label">The Day We Met</div>
+                        <div class="date-box">
+                            <div class="date-month">January</div>
+                            <div class="date-day">07</div>
+                            <div class="date-year">2025</div>
+                        </div>
+                        <div class="date-emoji">💑</div>
+                    </div>
+                    
+                    <div class="days-count">
+                        <div class="count-number" id="daysCount">0</div>
+                        <div class="count-label">
+                            <p>Days of happiness together</p>
+                            <p class="sub-label">and counting...</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item past">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>January 7, 2025</h4>
+                            <p>Our story began</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item present">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Today</h4>
+                            <p>Still writing our beautiful story</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item future">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Forever</h4>
+                            <p>Many more beautiful days ahead</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 8: Her Photos -->
+        <div class="step" id="step8">
+            <div class="photos-container">
+                <div class="photos-header">
+                    <h2><i class="fas fa-camera"></i> My Beautiful Imalka</h2>
+                    <p class="photos-subtitle">Every photo tells our love story</p>
+                </div>
+                
+                <div class="photo-gallery">
+                    <!-- Photo 1 -->
+                    <div class="photo-slide active">
+                        <div class="photo-frame">
+                            <img src="https://uploads.onecompiler.io/42pw3bqaa/44aeqdxs9/1000325904.jpg" 
+                                 alt="My Beautiful Imalka" 
+                                 class="photo-img"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1494790108755-2616c113a1c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                            <div class="photo-overlay">
+                                <div class="photo-message">
+                                    <h3>To My Sunshine</h3>
+                                    <p>Your smile brightens my world</p>
+                                </div>
+                            </div>
+                            <div class="photo-border"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo 2 -->
+                    <div class="photo-slide">
+                        <div class="photo-frame">
+                            <img src="https://uploads.onecompiler.io/42pw3bqaa/44aeqdxs9/1000106664.jpg" 
+                                 alt="My Love Imalka" 
+                                 class="photo-img"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                            <div class="photo-overlay">
+                                <div class="photo-message">
+                                    <h3>My Everything</h3>
+                                    <p>You complete my world</p>
+                                </div>
+                            </div>
+                            <div class="photo-border"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="photo-controls">
+                    <button class="control-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="photo-indicators">
+                        <span class="indicator active"></span>
+                        <span class="indicator"></span>
+                    </div>
+                    <button class="control-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="photo-note">
+                    <p>Every time I see your photo, my heart skips a beat 💓</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 9: Loving Words Animation -->
+        <div class="step" id="step9">
+            <div class="words-container">
+                <div class="words-header">
+                    <h2><i class="fas fa-quote-right"></i> Words From My Heart</h2>
+                </div>
+                
+                <div class="words-animation">
+                    <div class="word-card active" id="card1">
+                        <div class="word-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="word-content">
+                            <h3>You Are My Sunshine</h3>
+                            <p>On my darkest days, you're the light that guides me. Your presence fills my life with warmth and happiness that I never knew existed.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="word-card" id="card2">
+                        <div class="word-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="word-content">
+                            <h3>My Heart Beats For You</h3>
+                            <p>Every heartbeat echoes your name. Every moment without you feels incomplete. You are the rhythm that keeps me alive.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="word-card" id="card3">
+                        <div class="word-icon">
+                            <i class="fas fa-infinity"></i>
+                        </div>
+                        <div class="word-content">
+                            <h3>Forever Yours</h3>
+                            <p>No matter where life takes us, no matter what challenges we face, I'll always be yours. Forever and always, through every season of life.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="animation-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">
+                            <span class="current">1</span>/<span class="total">3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 10: Percentage Animation -->
+        <div class="step" id="step10">
+            <div class="percentage-container">
+                <div class="percentage-header">
+                    <h2><i class="fas fa-chart-line"></i> My Feelings For You</h2>
+                </div>
+                
+                <div class="percentage-cards">
+                    <div class="percent-card">
+                        <div class="percent-title">
+                            <span class="percent-emoji">🥺💗</span>
+                            <h3>I Love You</h3>
+                        </div>
+                        <div class="percent-display">
+                            <div class="circle-container">
+                                <svg width="160" height="160" viewBox="0 0 160 160">
+                                    <circle class="circle-bg" cx="80" cy="80" r="70"></circle>
+                                    <circle class="circle-fill love-circle" cx="80" cy="80" r="70"></circle>
+                                </svg>
+                                <div class="percent-value" id="lovePercent">0%</div>
+                            </div>
+                            <p class="percent-note">Growing stronger every day</p>
+                        </div>
+                    </div>
+                    
+                    <div class="percent-card">
+                        <div class="percent-title">
+                            <span class="percent-emoji">🥺💗</span>
+                            <h3>I Miss You</h3>
+                        </div>
+                        <div class="percent-display">
+                            <div class="circle-container">
+                                <svg width="160" height="160" viewBox="0 0 160 160">
+                                    <circle class="circle-bg" cx="80" cy="80" r="70"></circle>
+                                    <circle class="circle-fill miss-circle" cx="80" cy="80" r="70"></circle>
+                                </svg>
+                                <div class="percent-value" id="missPercent">0%</div>
+                            </div>
+                            <p class="percent-note">Even when we're together</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="percentage-note">
+                    <p>These numbers could never truly capture how much you mean to me</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 11: Rabbit with Big Heart -->
+        <div class="step" id="step11">
+            <div class="rabbit-scene">
+                <div class="scene-title">
+                    <h2><i class="fas fa-heart"></i> A Heart Just For You</h2>
+                </div>
+                
+                <div class="rabbit-animation">
+                    <div class="rabbit">
+                        <div class="rabbit-ear left"></div>
+                        <div class="rabbit-ear right"></div>
+                        <div class="rabbit-face">
+                            <div class="rabbit-eye"></div>
+                            <div class="rabbit-eye"></div>
+                            <div class="rabbit-nose"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="big-heart">
+                        💖
+                    </div>
+                    
+                    <div class="floating-hearts">
+                        <div class="mini-heart">💕</div>
+                        <div class="mini-heart">💓</div>
+                        <div class="mini-heart">💗</div>
+                    </div>
+                </div>
+                
+                <div class="rabbit-message">
+                    <p>Carrying all my love just for you</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 12: Special Note with Photo -->
+        <div class="step" id="step12">
+            <div class="note-container">
+                <div class="note-header">
+                    <h2><i class="fas fa-envelope-open-text"></i> A Special Note</h2>
+                </div>
+                
+                <div class="note-content">
+                    <div class="note-photo">
+                        <img src="https://uploads.onecompiler.io/42pw3bqaa/44aeqdxs9/1000118449.jpg" 
+                             alt="Special Note for Imalka" 
+                             class="note-img"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                        <div class="photo-overlay-note">
+                            <div class="note-message">
+                                <h3>My Dearest Imalka</h3>
+                                <p>Every moment with you is precious. Your love has transformed my world in ways I never imagined possible.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="note-text">
+                        <p>My love,</p>
+                        <p>With every beat of my heart, I cherish you more. Your laughter is my favorite melody, your smile my sunshine, and your love my greatest treasure.</p>
+                        <p>No words can truly express how much you mean to me, but I hope you feel it in every moment we share.</p>
+                        <div class="note-signature">
+                            <div class="signature-line"></div>
+                            <p>Forever yours,</p>
+                            <p class="signature-name">With all my love</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 13: Falling Hearts & Finish -->
+        <div class="step" id="step13">
+            <div class="finish-container">
+                <div class="hearts-fall" id="fallingHeartsContainer"></div>
+                
+                <div class="finish-content">
+                    <div class="foreign-message">
+                        <h2 class="foreign-text">Je t'aime mon amour</h2>
+                        <p class="translation">I love you my love (in French)</p>
+                    </div>
+                    
+                    <div class="finish-instruction">
+                        <p>This beautiful journey ends here, but our love story continues forever</p>
+                    </div>
+                    
+                    <button class="finish-btn" id="sendFinalWhatsApp">
+                        <i class="fas fa-paper-plane"></i> Send Final Message
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 14: Final WhatsApp Message -->
+        <div class="step" id="step14">
+            <div class="final-container">
+                <div class="final-card">
+                    <div class="final-header">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h2>Message Sent Successfully! 💌</h2>
+                    </div>
+                    
+                    <div class="whatsapp-final">
+                        <div class="whatsapp-preview">
+                            <div class="preview-header">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp Message</span>
+                            </div>
+                            <div class="preview-body">
+                                <div class="preview-message">
+                                    <p>I Love You Too 🥺💗</p>
+                                    <span class="preview-time">Just now</span>
+                                </div>
+                                <div class="preview-info">
+                                    <p><i class="fas fa-user"></i> To: Imalka</p>
+                                    <p><i class="fas fa-phone"></i> Number: 94742179316</p>
+                                </div>
+                                <div class="delivery-status-final">
+                                    <i class="fas fa-check-double"></i>
+                                    <span>Delivered & Read</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="completion-message">
+                        <h3>💝 Your Love Journey is Complete! 💝</h3>
+                        <p>Every step represents a piece of my heart that belongs only to you</p>
+                        
+                        <div class="celebration-icons">
+                            <span>🎉</span>
+                            <span>✨</span>
+                            <span>💖</span>
+                            <span>✨</span>
+                            <span>🎉</span>
+                        </div>
+                    </div>
+                    
+                    <button class="restart-btn" id="restartAll">
+                        <i class="fas fa-redo"></i> Experience Again
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
